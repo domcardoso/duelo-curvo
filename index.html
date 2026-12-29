@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#041917">
+<title>Duelo Curvo</title>
+<meta name="description" content="Duelo de arco e flecha para até seis jogadores, no Windows.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Convite para o Duelo Curvo">
+<meta property="og:description" content="Duelo de arco e flecha para até seis jogadores, no Windows.">
+<meta property="og:url" content="https://domcardoso.github.io/duelo-curvo/">
+<meta property="og:image" content="https://domcardoso.github.io/duelo-curvo/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="icone.png">
+<link rel="preload" as="image" href="moinho.jpg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<img class="cena" src="moinho.jpg" alt="" width="1672" height="941">
+<main>
+  <h1>Duelo<br>Curvo</h1>
+  <p class="lugar"><span>Moinho Velho</span></p>
+  <p id="recado" role="status">Baixe o jogo para criar uma sala ou entrar na de um amigo.</p>
+  <nav id="acoes" aria-label="Entrar no jogo">
+    <a id="jogar" class="acao" hidden>Jogar</a>
+    <a id="baixar" class="acao" href="https://github.com/domcardoso/duelo-curvo/releases/latest/download/Duelo-Curvo.zip">Baixar o jogo</a>
+  </nav>
+  <section id="primeira" hidden>
+    <h2>Primeira vez no jogo?</h2>
+    <ol>
+      <li>Baixe e extraia a pasta inteira.</li>
+      <li>Abra o <b>DueloCurvo.exe</b> uma vez.</li>
+      <li>Volte a esta página e clique em <b>Jogar</b>.</li>
+    </ol>
+  </section>
+  <p id="rede" hidden>Este convite só funciona na mesma rede de quem criou a sala.</p>
+</main>
+<script src="convite.js"></script>
+</body>
+</html>
