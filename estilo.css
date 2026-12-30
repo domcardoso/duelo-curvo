@@ -25,6 +25,7 @@ nav { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; 
 .acao:hover, .acao:focus-visible, nav:not(:hover):not(:focus-within) .acao:not([hidden]):first-of-type, nav:not(:hover):not(:focus-within) #jogar[hidden] + .acao { color: var(--ouro); }
 .acao:hover::before, .acao:focus-visible::before, nav:not(:hover):not(:focus-within) .acao:not([hidden]):first-of-type::before, nav:not(:hover):not(:focus-within) #jogar[hidden] + .acao::before { opacity: 1; transform: none; }
 .acao:focus-visible { outline: 2px solid var(--ouro); outline-offset: 2px; }
+#tenho { max-width: 350px; margin-top: 20px; color: var(--nevoa); }
 #primeira { margin-top: 32px; color: var(--nevoa); }
 h2 { font: 400 20px/1.3 var(--titulo); color: var(--creme); }
 ol { margin-top: 8px; padding-left: 22px; }
