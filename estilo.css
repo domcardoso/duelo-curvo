@@ -11,13 +11,11 @@
 [hidden] { display: none !important; }
 html { background: var(--noite); color-scheme: dark; }
 body { min-height: 100vh; min-height: 100svh; color: var(--creme); font: 17px/1.55 var(--texto); }
-.cena { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; z-index: -2; }
+.cena { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 82% 50%; z-index: -2; }
 body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(4 14 13 / .92) 0, rgb(4 14 13 / .8) 30%, rgb(4 14 13 / 0) 62%); }
 main { width: min(100%, 520px); min-height: 100vh; min-height: 100svh; margin-left: clamp(0px, 5vw, 96px); padding: 40px 24px; display: flex; flex-direction: column; justify-content: center; }
 h1 { font: 400 clamp(56px, 6.4vw, 92px)/.95 var(--titulo); letter-spacing: .06em; text-transform: uppercase; }
-.lugar { display: flex; align-items: center; gap: 20px; max-width: 350px; margin: 18px 0 36px; color: var(--ouro); font-weight: 700; letter-spacing: .12em; white-space: nowrap; }
-.lugar::before, .lugar::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .7; }
-#recado { font-size: 20px; line-height: 1.45; text-wrap: balance; }
+#recado { margin-top: 28px; font-size: 20px; line-height: 1.45; text-wrap: balance; }
 nav { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 20px; }
 .acao { position: relative; display: flex; align-items: center; min-height: 52px; padding: 0 12px 0 60px; margin-left: -4px; color: var(--creme); font: 400 28px/1.2 var(--titulo); text-decoration: none; }
 /* A flecha do menu aponta a ação principal e segue o cursor. */
